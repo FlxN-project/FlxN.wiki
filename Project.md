@@ -30,4 +30,11 @@ GET -> host/resource/project/get/{id}
 
 In headers add X-AUTH-TOKEN
 ***
+
+### Get all
+
+GET -> host/resource/project/get
+
+In headers add X-AUTH-TOKEN
+***
 ### Delete
