@@ -38,3 +38,5 @@ GET -> host/resource/project/get
 In headers add X-AUTH-TOKEN
 ***
 ### Delete
+
+DEL -> host/resource/project/delete/{id}
