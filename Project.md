@@ -1,6 +1,6 @@
 Create
 
-POST -> http://localhost:8081/resource/project/create
+POST -> host/resource/project/create
 
 In headers add X-AUTH-TOKEN
 
@@ -12,6 +12,17 @@ In body add json data:
 }`
 ***
 Update
+
+PUT -> host/resource/project/update/{id}
+
+In headers add X-AUTH-TOKEN
+
+In body add json data:
+
+`{
+    "name":"project123",
+    "description":"123456"
+}`
 ***
 Get
 ***
