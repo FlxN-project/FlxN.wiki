@@ -25,5 +25,9 @@ In body add json data:
 }`
 ***
 ### Get
+
+GET -> host/resource/project/get/{id}
+
+In headers add X-AUTH-TOKEN
 ***
 ### Delete
