@@ -25,3 +25,6 @@ PUT -> host/resource/user/updateprofile
 
 In headers add X-AUTH-TOKEN
 
+In body add json data:
+
+`{"email":"email=mail@email.em","password":"123456"}`
