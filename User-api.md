@@ -1,6 +1,3 @@
-### Welcome to the FlxN wiki!
-***
-
 ### Registration:
 
 POST -> host/resource/user/register
